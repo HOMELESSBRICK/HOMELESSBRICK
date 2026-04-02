@@ -79,8 +79,8 @@ If you’re here for vibes… welcome.
 
 ## 🌍 Community
 
-- Twitter: [(add link)  ](https://x.com/HOMELESSBR29731)
-- Telegram: [(add link)](https://t.me/+utLrFu-cNtU3MzA0)  
+- [Twitter](https://x.com/HOMELESSBR29731)
+- [Telegram](https://t.me/+utLrFu-cNtU3MzA0)  
 
 ---
 
